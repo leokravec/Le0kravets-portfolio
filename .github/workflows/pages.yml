@@ -29,6 +29,7 @@ jobs:
         run: |
           mkdir -p _site
           cp ./*.html .nojekyll _site/
+          cp -R framer-runtime _site/
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v4
         with:
